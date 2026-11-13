@@ -26,7 +26,9 @@ author_profile: true
 
 **PhD Mentor, WPI**: 2022--2026
  - Mentor undergraduate Data Science / Computer Science capstone projects
- - Mentor high school ML/AI research projects at Massachusetts Academy of Math and Science (Mass Academy) 
+ - Mentor high school ML/AI research projects at Massachusetts Academy of Math and Science (Mass Academy)
+
+ **Volunteer Helper for *Women in Data Science (WiDS)* Central Massachusetts Conference**: 2026
 
 **Volunteer Mentor for *Human Edge: Work, Identity, and Opportunity in the Age of AI*, Mass. Tech. Collaborative**: 2026
 
