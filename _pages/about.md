@@ -17,7 +17,7 @@ I’m a PhD candidate at Worcester Polytechnic Institute (WPI) in the [DAISY Lab
 
 ## Recent News
 
-- **Oct 26**: Joining <a href= "https://nttdata-aivista.com/">NTT DATA AIVISTA</a> this fall as an AI scientist intern.
+- **Oct 26**: Joining <a href= "https://nttdata-aivista.com/">NTT DATA AIVISTA</a> in Palo Alto, CA this fall as an AI scientist intern.
 
 - **Sept 26**: Workshop paper on a novel approach to architecture-preconditioned optimization accepted @ NeurIPS's OPT 2026. Check out the new <a href="https://github.com/deoliveirajoshua/torchtangents">torchtangents</a> package on GitHub.
 
