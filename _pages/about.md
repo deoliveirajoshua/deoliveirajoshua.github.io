@@ -12,7 +12,7 @@ redirect_from:
 My research is on **Deep Learning Optimization**, with a focus on discovering ways to understand the dynamics of how neural networks learn during training.
 
 ## Bio
-I’m a PhD candidate at Worcester Polytechnic Institute (WPI) in the [DAISY Lab](https://daisy.wpi.edu/), advised by Professor Elke Rundensteiner. Prior to my PhD, I earned B.S. degrees in computer science and data science at WPI.
+I am a PhD candidate on the Data Science Program at Worcester Polytechnic Institute (WPI), advised by Professor Elke Rundensteiner. I am a member of the [*DAISY Lab*](https://daisy.wpi.edu/), trainee in the [*NRT CEDAR Program*](https://wp.wpi.edu/cedar/studenttrainees/), and the sole graduate researcher on the *Supporting Student Success* grant. Prior to my PhD, I earned B.S. degrees in Computer Science and Data Science at WPI.
 
 
 ## Recent News
