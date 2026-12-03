@@ -43,12 +43,23 @@ I am a PhD candidate on the Data Science Program at Worcester Polytechnic Instit
 
 <div style="display: flex; align-items: center; margin-bottom: 20px;">
   <div style="flex-shrink: 0; margin-right: 15px;">
+    <img src="..\images\torchtangents_logo_light_opt_2026.svg" alt="Thumbnail figure for OPT Workshop @ NeurIPS Paper" width="300px">
+  </div>
+  <div>
+    <strong><a href="https://arxiv.org/abs/2612.03000">TorchTangents: An Accessible Bridge for Architecture-Preconditioned Optimizers</a></strong><br>
+    <strong>Joshua DeOliveira</strong> and Elke Rundensteiner.<br>
+    <strong>OPT Workshop @ NeurIPS, 2026.</strong>
+  </div>
+</div>
+
+<div style="display: flex; align-items: center; margin-bottom: 20px;">
+  <div style="flex-shrink: 0; margin-right: 15px;">
     <img src="..\images\demo_cikm_2026.jpg" alt="Thumbnail figure for CIKM 2026 Demo-Track Paper" width="300px">
   </div>
   <div>
     <strong><a href="https://doi.org/10.1145/3799682.3840236">Flagger: A Platform for Operationalizing AI-Driven Early Warning Predictions to Find Personalized Interventions Faster</a></strong><br>
     <strong>Joshua DeOliveira</strong>, Ajay Bhagavatula, Emily Perlow, Arne Gericke, Ermal Toto, Elke Rundensteiner.<br>
-    <strong>(To Appear In) CIKM, 2026.</strong>
+    <strong>CIKM Demo Track, 2026.</strong>
   </div>
 </div>
 
