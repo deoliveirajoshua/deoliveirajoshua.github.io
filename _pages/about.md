@@ -17,7 +17,7 @@ I am a PhD candidate in the Data Science Program at Worcester Polytechnic Instit
 
 ## Recent News
 
-- **Oct 26**: Joining <a href= "https://nttdata-aivista.com/">NTT DATA AIVISTA</a> in Palo Alto, CA this fall as an AI scientist intern.
+- **Oct 26**: Joined <a href= "https://nttdata-aivista.com/">NTT DATA AIVISTA</a> in Palo Alto, CA this fall as an AI scientist intern, where I am working on research relating to ontology-constrained LLM agents.
 
 - **Sept 26**: Workshop paper on a novel approach to architecture-preconditioned optimization accepted @ NeurIPS's OPT 2026. Check out the new <a href="https://github.com/deoliveirajoshua/torchtangents">torchtangents</a> package on GitHub.
 
@@ -33,9 +33,9 @@ I am a PhD candidate in the Data Science Program at Worcester Polytechnic Instit
 
 - **Sept 23**: Won first place award at the <a href="https://www.challenge.gov/?challenge=appliedaichallengellms&tab=winners">US Gov's GSA's Applied AI Challenge in LLMS</a> with <a href= "https://www.topologe.com/">Topologe</a> for detecting long-form generated text from blackbox LLMs.
 
-- **May 23**: Joining <a href= "https://www.topologe.com/">Topologe</a> for a second summer as a research intern working on adversarial attacking, as well as novel ways of featurizing long-form text.
+- **May 23**: Joined <a href= "https://www.topologe.com/">Topologe</a> for a second summer as a research intern working on adversarial attacking, as well as novel ways of featurizing long-form text.
 
-- **May 22**: Joining <a href= "https://www.topologe.com/">Topologe</a>  as a summer research intern working on perturbation modeling and adversarial attacking against white-box computer vision models.
+- **May 22**: Joined <a href= "https://www.topologe.com/">Topologe</a>  as a summer research intern working on perturbation modeling and adversarial attacking against white-box computer vision models.
 
 
 ## Select Publications
