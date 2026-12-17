@@ -17,6 +17,8 @@ I am a PhD candidate in the Data Science Program at Worcester Polytechnic Instit
 
 ## Recent News
 
+- **Dec 26**: Co-authored paper on a new benchmark for detecting anomalous traces in multi-agent systems @ ICLR 2027. Congrats Lei!
+
 - **Oct 26**: Joined <a href= "https://nttdata-aivista.com/">NTT DATA AIVISTA</a> in Palo Alto, CA this fall as an AI scientist intern, where I am working on research relating to ontology-constrained LLM agents.
 
 - **Sept 26**: Workshop paper on a novel approach to architecture-preconditioned optimization accepted @ NeurIPS's OPT 2026. Check out the new <a href="https://github.com/deoliveirajoshua/torchtangents">torchtangents</a> package on GitHub.
