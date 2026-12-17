@@ -16,7 +16,20 @@ I have first-author publications in AAAI, CIKM, and Big Data.
 
 <div style="display: flex; align-items: center; margin-bottom: 20px;">
   <div style="flex-shrink: 0; margin-right: 15px;">
-    <img src="..\images\torchtangents_logo_light_opt_2026.svg" alt="Thumbnail figure for OPT Workshop @ NeurIPS Paper" width="300px">
+    <img src="..\images\maadbench_iclr_2027.png" alt="Thumbnail figure for ICLR 2027 Paper" width="300px">
+  </div>
+  <div>
+    <strong><a href="https://www.arxiv.org/abs/2609.36556">MaadBench: The Refreshable Paradigm for Anomaly Detection in Multi-Agent Systems</a></strong><br>
+    Lei Ma, Dennis Hofmann, Haowen Xu, <strong>Joshua DeOliveira</strong>, Peter VanNostrand Lei Cao, Elke Rundensteiner<br>
+    <strong>ICLR 2027.</strong>
+  </div>
+</div>
+
+---
+
+<div style="display: flex; align-items: center; margin-bottom: 20px;">
+  <div style="flex-shrink: 0; margin-right: 15px;">
+    <img src="..\images\torchtangents_logo_light_opt_2026.svg" alt="Thumbnail figure for OPT 2026 Workshop @ NeurIPS Paper" width="300px">
   </div>
   <div>
     <strong><a href="https://arxiv.org/abs/2612.03000">TorchTangents: An Accessible Bridge for Architecture-Preconditioned Optimizers</a></strong><br>
